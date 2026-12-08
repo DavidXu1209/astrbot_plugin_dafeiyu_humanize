@@ -1,0 +1,102 @@
+{
+  "owner_qq": {
+    "description": "主人 QQ 号",
+    "type": "string",
+    "default": ""
+  },
+  "adapter_id": {
+    "description": "QQ 平台适配器 ID",
+    "type": "string",
+    "default": "dafeiyu_qq"
+  },
+  "delay_enabled": {
+    "description": "回复前随机等一等（期间连发的文字合并成一轮回）",
+    "type": "bool",
+    "default": true
+  },
+  "cold_after_minutes": {
+    "description": "超过多少分钟没来往算“隔了一阵”",
+    "type": "float",
+    "default": 10
+  },
+  "cold_min_seconds": {
+    "description": "隔了一阵后，最少等几秒再回",
+    "type": "float",
+    "default": 60
+  },
+  "cold_max_seconds": {
+    "description": "隔了一阵后，最多等几秒再回",
+    "type": "float",
+    "default": 360
+  },
+  "hot_min_seconds": {
+    "description": "正在来回聊时，最少等几秒",
+    "type": "float",
+    "default": 2
+  },
+  "hot_max_seconds": {
+    "description": "正在来回聊时，最多等几秒",
+    "type": "float",
+    "default": 10
+  },
+  "casual_enabled": {
+    "description": "发出前去句号、少叹号、部分逗号换空格",
+    "type": "bool",
+    "default": true
+  },
+  "comma_to_space_chance": {
+    "description": "中文逗号换成空格的概率",
+    "type": "float",
+    "default": 0.35
+  },
+  "trim_chars": {
+    "description": "闲聊时回复超过这么多字就在句子边界截短（0 关闭）",
+    "type": "int",
+    "default": 90
+  },
+  "repeat_enabled": {
+    "description": "统计最近回复里重复的说法并让她这次别用",
+    "type": "bool",
+    "default": true
+  },
+  "repeat_window": {
+    "description": "统计最近多少条回复",
+    "type": "int",
+    "default": 40
+  },
+  "repeat_min_count": {
+    "description": "在几条里出现过就算重复",
+    "type": "int",
+    "default": 3
+  },
+  "examples_enabled": {
+    "description": "每轮随机放几段说话手感示范",
+    "type": "bool",
+    "default": true
+  },
+  "examples_per_turn": {
+    "description": "每轮放几段示范",
+    "type": "int",
+    "default": 3
+  },
+  "mood_enabled": {
+    "description": "隐藏心情标记记账（心情有惯性、随时间淡掉）",
+    "type": "bool",
+    "default": true
+  },
+  "mood_decay_minutes": {
+    "description": "心情强度每多少分钟掉一级",
+    "type": "float",
+    "default": 30
+  },
+  "schedule_enabled": {
+    "description": "跟生活日程挂钩：隔了一阵他来找时，她在忙就先秒回一句在干嘛、过 1–6 分钟再正式回；空着就几秒回",
+    "type": "bool",
+    "default": true
+  },
+  "busy_check_timeout": {
+    "description": "判断忙不忙的那次模型调用最多等几秒",
+    "type": "float",
+    "default": 15
+  }
+}

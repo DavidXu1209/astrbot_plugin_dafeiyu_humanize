@@ -1,0 +1,6 @@
+name: astrbot_plugin_dafeiyu_humanize
+display_name: 大肥鱼真人感
+desc: 主人私聊专用：跟生活日程挂钩的回复节奏（忙时先回一句在干嘛）、合并连发消息、发出前去掉工整标点、防口头禅复读、心情有惯性。
+version: v0.2.0
+author: David Xu
+repo: https://github.com/DavidXu1209/astrbot_plugin_dafeiyu_humanize
